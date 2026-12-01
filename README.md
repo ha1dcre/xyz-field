@@ -2,7 +2,7 @@
 
 XYZ is a pattern sequencer for the OP-1 Field. Eight scenes link patterns across eight tracks. Each track has eight patterns with their own length and clock division, up to 64 steps per pattern. Each track has one sound. The screenshots show XYZ running in the OP-1 Field emulator.
 
-![XYZ Steps showing 16 steps and four main pages](images/steps.png)
+![XYZ Steps showing the step grid and the track-solo shortcut](images/steps.png)
 
 ## Install through Open Field
 
@@ -22,7 +22,13 @@ Keeping the same filename lets the installer replace the previous `XYZ.pack`. If
 2. Play a note or chord on the keyboard. You hear it as you play. When you release the last key, XYZ saves the step and advances. **Shift + keyboard** adds notes to the current step.
 3. Use **← / →** to step back or forward. Hold **Shift** and press a button in the top row to jump directly within the current bank. **Synth–Mixer** select steps 1–4, **T1–T4** select 5–8, and **sound slots 1–8** select 9–16.
 4. Turn **Orange** to hold a chord across multiple steps. Click **Orange** to audition the step. Click **Blue** to advance to the next bank of 16.
-5. Press **Play**. Tap **Scissors** to clear the selected step. Hold and release **Scissors** to clear the pattern. Press **Drop** to undo the last clear in that pattern.
+5. Press **Play**. To hear one track, hold its **1–8** sound-slot button and press **Play**. Release both buttons and press **Play** again to return to the current mixer settings. Tap **Scissors** to clear one step or hold and release it to clear the pattern. Press **Drop** to undo.
+
+### Random Steps
+
+![Random Steps on a drum track](images/random.png)
+
+In **T1 Steps**, hold **Shift** and click **Gray** to generate a rhythm for the selected track. Melodic sounds use single notes from the current root and scale. On drum kits the roll uses different playable pads, including imported Drum Sampler kits. An individual drum sound or WAV one-shot stays on that sound. Press **Drop** to undo the roll.
 
 ## Sounds, samples, and scales
 
@@ -47,19 +53,23 @@ Hold **Shift + a step button in the top row** to open **Step Locks**. Click **Bl
 
 ## Scenes and projects
 
+![The first eight piano keys launch and select scenes](images/scenes.png)
+
 ![Pattern View showing eight tracks with individual pattern lengths](images/pattern-view.png)
 
 Open **T3 Scenes**. The first eight chromatic keys launch scenes 1–8. While the sequencer is playing, the scene change takes effect at the next bar. Hold **Shift** and press a key to select a scene for editing. Press **T3** again to open **Pattern View**. Turn **Blue** to scroll, press **1–8** to select a track, and click **Orange** to open its steps.
 
-In **Scenes**, turn **Blue** to select the track's pattern, **Gray** to select the next scene, and **Orange** to set the number of bars before the change. Click **Gray** to enable per-scene mutes and FX wet levels. Copy a scene with **Shift + Lift**, select a destination, and press **Shift + Drop**. XYZ creates independent copies of the patterns when slots are available.
+In **Scenes**, turn **Blue** to select the track's pattern, **Gray** to select the next scene, and **Orange** to set the number of bars before the change. Click **Gray** to enable per-scene mutes and FX wet levels. To copy a scene, hold **Shift** and press **Lift**, then press the target piano key. The copy is selected for editing and keeps independent patterns, locks, and scene mix. Press **Lift** again to cancel the target selection.
 
 Each tape has its own XYZ bank. XYZ saves after a short pause. Press **Shift + Rec** to save immediately. In **Scenes**, hold **Shift** and click **Ochre** to create a temporary checkpoint. Hold **Shift** and click **Orange** to restore it. In this mode, **Shift + Rec** commits the changes.
 
 ## Mix, effects, and recording
 
+![The mixer with track 2 soloed](images/mix.png)
+
 ![XYZ recording screen showing eight passes and the Tape overwrite warning](images/tape-route.png)
 
-In **T4 Mix**, turn **Blue** for track level and **Ochre** for pan. Press **Shift + 1–8** to mute tracks. Click **Orange** to open Track FX. Turn **Blue** to pick an effect and **Ochre** for its wet level.
+In **T4 Mix**, turn **Blue** for track level and **Ochre** for pan. Press **Shift + 1–8** to mute tracks. Click **Ochre** to solo the selected track, then click again on that track to clear solo. Solo is a monitoring control and Tape records using the selected routing mode. Click **Orange** to open Track FX. Turn **Blue** to pick an effect and **Ochre** for its wet level.
 
 Press **REC** in **Mix** or click **Gray** to open **Record to Tape**. Turn the first encoder (**Blue**) to select the recording mode.
 
@@ -78,7 +88,7 @@ Turn **Ochre** to set **Free** or **1, 2, 4, 8, 16, 32, 64, 128, or 256 bars**. 
 
 ## Help and troubleshooting
 
-![XYZ Help showing four cards for step entry](images/help.png)
+![XYZ Help showing four mixer shortcuts](images/help.png)
 
 Press **Help** to open the guide for the current page. **T1–T4** jump to a topic. Turn **Blue** or use **← / →** to scroll. Press **Help** again to close it.
 
