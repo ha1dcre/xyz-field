@@ -1,84 +1,82 @@
-# XYZ für OP-1 Field
+# XYZ for OP-1 Field
 
-XYZ v14 ist ein Pattern-Sequencer für das OP-1 Field. Acht Spuren teilen sich acht Szenen. Jede Spur hat acht Patterns mit jeweils eigener Länge und Teilung und bis zu 64 Steps. Der Sound gilt für die gesamte Spur. Dieses Manual verwendet die englischen Bezeichnungen des Displays. Die Bilder zeigen XYZ im OP-1-Field-Emulator.
+XYZ is a pattern sequencer for the OP-1 Field. Eight scenes link patterns across eight tracks. Each track has eight patterns with their own length and clock division, up to 64 steps per pattern. Each track has one sound. The screenshots show XYZ running in the OP-1 Field emulator.
 
-![XYZ Steps mit 16 Steps und den vier Hauptseiten](images/steps.png)
+![XYZ Steps showing 16 steps and four main pages](images/steps.png)
 
-## Installieren über Open Field
+## Install through Open Field
 
-Voraussetzung ist ein OP-1 Field mit OS **1.7.3** und installiertem **Open Field**. XYZ v14 wurde mit **Open Field 0.31 / Base 49** im Emulator geprüft. Für die erste Open-Field-Installation folge der Anleitung des Projekts. [Open-Field-Anleitung](https://github.com/LaP0573/open-field/blob/main/docs/guide.md)
+You need an OP-1 Field on OS **1.7.3** with **Open Field** installed. XYZ was tested in the emulator with **Open Field 0.31 / Base 49**. For a first-time Open Field installation, follow the project guide. [Open Field guide](https://github.com/LaP0573/open-field/blob/main/docs/guide.md)
 
-1. Lade [XYZ.pack](https://github.com/ha1dcre/xyz-field/releases/latest/download/XYZ.pack) aus dem Release herunter.
-2. Starte das OP-1 Field normal und verbinde es per USB-Datenkabel mit dem Computer.
-3. Öffne den [Open-Field-Installer](https://lap0573.github.io/open-field/) in Chrome und wähle **Connect**. Füge im Pack-Bereich über **+** die Datei `XYZ.pack` hinzu.
-4. Sende die Änderungen und bestätige am OP-1 Field mit **T1**. Warte den Neustart ab.
-5. Drücke **Synth** oder **Drum**. Halte **Shift** und drücke **Sequencer**. Wähle **XYZ** mit Blau und bestätige mit **Sequencer**. Die Auswahl wird für Synth und Drum getrennt gespeichert.
+1. [Download XYZ](https://github.com/ha1dcre/xyz-field/releases/latest/download/XYZ.pack).
+2. Turn on the OP-1 Field normally and connect it to your computer with a USB data cable.
+3. In Chrome, open the installer and click **Connect**. Under **Packs**, use **+** to add `XYZ.pack`. [Open Field installer](https://lap0573.github.io/open-field/)
+4. Send the changes, confirm with **T1** on the OP-1 Field, and wait for it to restart.
+5. Press **Synth** or **Drum**. Hold **Shift** and press **Sequencer**. Choose **XYZ** with **Blue** and confirm with **Sequencer**. The OP-1 Field saves the selection separately for Synth and Drum.
 
-Bei einem Update mit demselben Namen ersetzt der Installer die bisherige `XYZ.pack`. Falls noch `patterntracks.pack` installiert ist, markiere diesen alten Eintrag einmal im selben Vorgang zum Entfernen.
+Keeping the same filename lets the installer replace the previous `XYZ.pack`. If you still have `patterntracks.pack` installed, mark it for removal in the same installer session.
 
-## Das erste Pattern
+## Make your first pattern
 
-1. Öffne **T1 Steps** und wähle die Spur mit den Sound-Slot-Tasten **1–8**.
-2. Spiele eine Note oder einen Akkord auf dem Keyboard. Du hörst die Eingabe direkt. Beim Loslassen der letzten Taste speichert XYZ den Step und geht weiter. **Shift + Keyboard** fügt Töne zum aktuellen Step hinzu.
-3. Gehe mit **← / →** zurück oder weiter. Mit **Shift + obere Tastenreihe** kannst du in der aktuellen Bank direkt springen. **Synth–Mixer** sind Steps 1–4, **T1–T4** sind 5–8, die **Sound-Slots 1–8** sind 9–16.
-4. Drehe **Orange**, um einen Akkord über mehrere Steps zu halten. Klicke **Orange**, um den Step vorzuhören. **Blau klicken** schaltet zur nächsten 16er-Bank.
-5. Drücke **PLAY**. Ein kurzer Druck auf die **Schere** leert den gewählten Step. Halten und Loslassen leert das Pattern. **Drop** holt das letzte Löschen im selben Pattern zurück.
+1. Open **T1 Steps** and select a track with the **1–8** sound-slot buttons.
+2. Play a note or chord on the keyboard. You hear it as you play. When you release the last key, XYZ saves the step and advances. **Shift + keyboard** adds notes to the current step.
+3. Use **← / →** to step back or forward. Hold **Shift** and press a button in the top row to jump directly within the current bank. **Synth–Mixer** select steps 1–4, **T1–T4** select 5–8, and **sound slots 1–8** select 9–16.
+4. Turn **Orange** to hold a chord across multiple steps. Click **Orange** to audition the step. Click **Blue** to advance to the next bank of 16.
+5. Press **Play**. Tap **Scissors** to clear the selected step. Hold and release **Scissors** to clear the pattern. Press **Drop** to undo the last clear in that pattern.
 
-## Sounds, Samples und Skalen
+## Sounds, samples, and scales
 
-![Sound-Seite mit direktem Zugriff auf den Synth- und Drum-Browser](images/sound.png)
+![Sound page with direct access to the Synth and Drum browsers](images/sound.png)
 
-Öffne **T2 Sound** und wähle die Spur. **Blau klicken** öffnet den Synth-Browser, **Orange klicken** den Drum-Browser. Beide enthalten ihre Sampler-Presets. In der Field-Liste wählst du mit Blau die Kategorie und mit Ocker das Preset. Spiel zum Vorhören auf dem Keyboard und drücke **Sequencer**, um den Sound für diese XYZ-Spur zu übernehmen.
+Open **T2 Sound** and select a track. Click **Blue** to open the Synth browser or **Orange** to open the Drum browser. Both include sampler presets. In the OP-1 Field browser, use **Blue** for the category and **Ochre** for the preset. Play the keyboard to audition the sound, then press **Sequencer** to assign it to the XYZ track.
 
-XYZ übernimmt Sampler-Presets einschließlich der Pad-Einstellungen unterstützter Drum-Kits. Native Engines werden als kurze Stereoaufnahmen übernommen. Längere Klangverläufe können sich daher anders anhören als im Original-Patch.
+XYZ imports sampler presets and keeps pad settings for supported drum kits. It captures native engines as short stereo samples, so sounds that evolve over time can play back differently from the original patch.
 
-- **Shift halten** zeigt unter **Sound** die Einstellungen für Tonart, Skala und Tastaturmodus. **Blau** wählt die Tonart, **Ocker** die Skala und **Grau** zwischen `NOTE`, `TRIAD` und `SEVENTH`.
-- **Grau klicken** öffnet die Details mit den eingebauten Sounds und den WAV-Slots. Eigene One-Shots liegen im Ordner **XYZ Samples** als `sample1.wav` bis `sample8.wav`. Verwende PCM-WAV, 44,1 kHz, 16 Bit, bis zu zwei Sekunden. Für WAV-Slots stellen Ocker, Grau und Orange Attack, Decay und Release ein.
+- Hold **Shift** on **Sound** to reveal the key, scale, and keyboard mode. **Blue** selects the key, **Ochre** selects the scale, and **Gray** switches between `NOTE`, `TRIAD`, and `SEVENTH`.
+- Click **Gray** to open the built-in sounds and WAV slots. Put your own one-shots in **XYZ Samples** as `sample1.wav` through `sample8.wav`. Use 16-bit PCM WAV at 44.1 kHz, up to two seconds per file. For WAV slots, **Ochre**, **Gray**, and **Orange** adjust attack, decay, and release.
 
-## Step Locks, Commands und Live Fill
+## Step Locks, Commands, and Live Fill
 
-![XYZ Step Commands mit Reverse und der direkten Step-Auswahl](images/commands.png)
+![XYZ Step Commands showing Reverse and direct step selection](images/commands.png)
 
-Halte **Shift + eine Step-Taste der oberen Reihe**, um **Step Locks** zu öffnen. Ein Klick auf **Blau** öffnet **Step Automation** mit Sample-Start, Pitch, Lowpass und FX Wet. **Shift** zeigt Timing und Bedingungen. Halte **Shift + Step** und drücke **← / →**, um den Anschlag vor- oder zurückzuschieben.
+Hold **Shift + a step button in the top row** to open **Step Locks**. Click **Blue** to open **Step Automation**, where you can adjust sample start, pitch, low-pass cutoff, and FX wet mix. **Shift** shows timing and conditions. Hold **Shift + Step** and press **← / →** to nudge the note earlier or later.
 
-- **Shift + Orange-Klick** öffnet **Step Commands**. Obere Tastenreihe und Pfeile wählen den Step im Menü. **Blau drehen** wählt den Command, **Ocker** stellt seine Chance ein. **Grau klicken** löscht den Command. **Shift + Blau-Klick** wechselt die Bank, **Blau-Klick** geht zurück.
-- **Reverse** kehrt bei jeder Auslösung die Laufrichtung um. **Forward** setzt sie auf vorwärts. **Stutter** wiederholt den Anschlag. **Shift + Schere** hält den gewählten Live-Punch.
-- **Shift + PLAY** aktiviert Fill, solange **PLAY** gehalten wird. Bei vorgezogenen Steps gilt die Fill-Entscheidung zum vorgezogenen Zeitpunkt gemeinsam für Note, Command und FX Wet.
+- Hold **Shift** and click **Orange** to open **Step Commands**. Use the top row or arrows to select a step in the menu. Turn **Blue** to choose the command and **Ochre** to set its probability. Click **Gray** to clear it. Hold **Shift** and click **Blue** to change banks, or click **Blue** to go back.
+- **Reverse** flips playback direction each time it triggers. **Forward** sets playback to forward. **Stutter** retriggers the step. Hold **Shift + Scissors** to apply the selected Live Punch.
+- **Shift + Play** enables Fill while **Play** is held. When a step is nudged early, its note, command, and FX wet mix all check the Fill state at the earlier trigger time.
 
-## Szenen und Projekte
+## Scenes and projects
 
-![Pattern View mit acht Spuren und ihren individuellen Längen](images/pattern-view.png)
+![Pattern View showing eight tracks with individual pattern lengths](images/pattern-view.png)
 
-Öffne **T3 Scenes**. Die ersten acht chromatischen Klaviertasten starten Szene 1–8. Während der Wiedergabe wechselt die Szene an der nächsten Taktgrenze. **Shift + Klaviertaste** wählt eine Szene zum Editieren. Ein zweiter Druck auf **T3** öffnet die **Pattern View**. **Blau** blättert, **1–8** wählt eine Spur und **Orange klicken** öffnet deren Steps.
+Open **T3 Scenes**. The first eight chromatic keys launch scenes 1–8. While the sequencer is playing, the scene change takes effect at the next bar. Hold **Shift** and press a key to select a scene for editing. Press **T3** again to open **Pattern View**. Turn **Blue** to scroll, press **1–8** to select a track, and click **Orange** to open its steps.
 
-In **Scenes** wählt **Blau** das Pattern der Spur, **Grau drehen** die Folgeszene und **Orange drehen** die Anzahl der Takte bis zum Wechsel. **Grau klicken** aktiviert eigene Mutes und FX-Wet-Werte für die Szene. Kopiere eine Szene mit **Shift + Lift**, wähle das Ziel und drücke **Shift + Drop**. XYZ legt dabei unabhängige Patterns an, wenn passende Slots frei sind.
+In **Scenes**, turn **Blue** to select the track's pattern, **Gray** to select the next scene, and **Orange** to set the number of bars before the change. Click **Gray** to enable per-scene mutes and FX wet levels. Copy a scene with **Shift + Lift**, select a destination, and press **Shift + Drop**. XYZ creates independent copies of the patterns when slots are available.
 
-Jedes Tape hat seine XYZ-Bank. XYZ speichert nach einer kurzen Pause, **Shift + REC** speichert sofort. Mit **Shift + Ocker-Klick** in **Scenes** setzt du einen temporären Speicherpunkt. **Shift + Orange-Klick** stellt ihn wieder her. In diesem Modus übernimmt **Shift + REC** die Änderungen dauerhaft.
+Each tape has its own XYZ bank. XYZ saves after a short pause. Press **Shift + Rec** to save immediately. In **Scenes**, hold **Shift** and click **Ochre** to create a temporary checkpoint. Hold **Shift** and click **Orange** to restore it. In this mode, **Shift + Rec** commits the changes.
 
-## Mix, Effekte und Aufnehmen
+## Mix, effects, and recording
 
-![Tape Route mit Zielspur, Take-Länge, Tape-Tempo und Cue](images/tape-route.png)
+![Tape Route showing the destination track, take length, tape tempo, and cue](images/tape-route.png)
 
-In **T4 Mix** stellt Blau den Spurpegel und Ocker das Panorama ein. **Shift + 1–8** schaltet Spuren stumm. **Orange klicken** öffnet **Track FX**. Dort wählst du den Effekt mit Blau und den Wet-Anteil mit Ocker. **Grau klicken** öffnet **Tape Route**.
+In **T4 Mix**, turn **Blue** for track level and **Ochre** for pan. Press **Shift + 1–8** to mute tracks. Click **Orange** to open **Track FX**. Turn **Blue** to choose the effect and **Ochre** to set its wet mix. Click **Gray** to open **Tape Route**.
 
-1. Wähle in **Tape Route** die XYZ-Spur und stelle mit **Blau** das Tape-Ziel ein. Mehrere XYZ-Spuren können auf dasselbe Ziel gehen.
-2. Wähle mit **Ocker** `FREE` oder 1, 2, 4 bzw. 8 Takte. **Ocker klicken** speichert bei stehendem Tape die Position als Cue, **Orange klicken** ruft sie zurück.
-3. Wechsle zu **Tape** und wähle das Ziel. Mit dem Open-Field-Pack **8 tracks** erreichst du die Ziele 5–8 über **Tape halten + T1–T4**. Wähle die interne Klangquelle zum Aufnehmen.
-4. Halte **REC** und drücke **PLAY**. Ein fester Take beginnt ab Step 1 und folgt dem Tape-Tempo. Jeder Durchlauf schreibt auf die gewählte Tape-Spur.
+1. In **Tape Route**, select an XYZ track and use **Blue** to set the tape destination. You can route several XYZ tracks to the same destination.
+2. Turn **Ochre** to choose `FREE` or 1, 2, 4, or 8 bars. With the tape stopped, click **Ochre** to save the current position as a cue. Click **Orange** to return to it.
+3. Switch to **Tape** and select the destination. With Open Field's **8 tracks** pack installed, hold **Tape** and press **T1–T4** for destinations 5–8. Select the internal audio source for recording.
+4. Hold **Rec** and press **Play**. A fixed-length take starts at step 1 and follows the tape tempo. Each pass records to the selected tape track.
 
-## Hilfe und Fehlerbehebung
+## Help and troubleshooting
 
-![XYZ Help mit vier Karten zur Step-Eingabe](images/help.png)
+![XYZ Help showing four cards for step entry](images/help.png)
 
-**Help** öffnet die Hilfe zum aktuellen Tab. **T1–T4** springen zum Thema, **Blau** oder **← / →** blättern. **Help** schließt die Ansicht wieder.
+Press **Help** to open the guide for the current page. **T1–T4** jump to a topic. Turn **Blue** or use **← / →** to scroll. Press **Help** again to close it.
 
-- **Kein Sound** – Prüfe die Spur im Mixer und spiele sie unter **Sound** vor. Meldet XYZ `DSP OFF`, prüfe den Pack-Start und die Open-Field-Base.
-- **Ein Effekt wird trocken** – `FX DRY` markiert Spuren, deren Effekt XYZ unter hoher Last vorübergehend trocken schaltet. Die Anzeige im Mixer zeigt DSP-Last und Stimmenzahl.
-- **Projekt sichern** – Sichere das Tape und die zugehörigen XYZ-Daten unter `user/pf/patterntracks/`. Bei eigenen WAVs gehört auch **XYZ Samples** zur Sicherung.
-- **Pack entfernen** – Im Open-Field-Installer neben XYZ **Remove** wählen und die Änderung am Gerät bestätigen. Die Datenordner bleiben erhalten.
+- **No sound** — Check the track in the mixer and audition it on **Sound**. If XYZ displays `DSP OFF`, check that the pack loaded and that your Open Field base is compatible.
+- **An effect goes dry** — `FX DRY` marks tracks where XYZ temporarily bypasses the track effect under high load. The mixer displays DSP load and voice count.
+- **Back up a project** — Back up the tape and its XYZ data under `user/pf/patterntracks/`. If you use custom WAVs, back up **XYZ Samples** as well.
+- **Remove the pack** — Click **Remove** next to XYZ in the Open Field installer and confirm on the OP-1 Field. The data folders stay on the device.
 
-Die v14-Bedienung wurde im Emulator geprüft.
+## Download and licensing
 
-## Download und Rechte
-
-Dieses Repo enthält die Anleitung und die Dateien für den öffentlichen Download des Packs. Der XYZ-Quellcode ist privat. Open Field ist die separat installierte Laufzeit des Packs. [Open Field und seine Lizenz](https://github.com/LaP0573/open-field)
+This repository hosts the manual and public pack download. The XYZ source code is private. Install Open Field separately as the pack runtime. [Open Field and its license](https://github.com/LaP0573/open-field)
