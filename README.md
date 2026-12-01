@@ -1,6 +1,6 @@
 # XYZ for OP-1 Field
 
-XYZ is a pattern sequencer for the OP-1 Field. Eight scenes link patterns across eight tracks. Each track has eight patterns with their own length and clock division, up to 64 steps per pattern. Each track has one sound. The screenshots show XYZ running in the OP-1 Field emulator.
+XYZ is a pattern sequencer for the OP-1 Field. Eight scenes link patterns across eight tracks. Each track has eight patterns with their own length and clock division, up to 64 steps per pattern. Each track can keep a captured sound from the Field browser. The screenshots show XYZ running in the OP-1 Field emulator.
 
 ![XYZ Steps showing the step grid and the track-solo shortcut](images/steps.png)
 
@@ -19,7 +19,7 @@ Keeping the same filename lets the installer replace the previous `XYZ.pack`. If
 ## Make your first pattern
 
 1. Open **T1 Steps** and select a track with the **1–8** sound-slot buttons.
-2. Play a note or chord on the keyboard. You hear it as you play. When you release the last key, XYZ saves the step and advances. **Shift + keyboard** adds notes to the current step.
+2. **Preview** lets you try notes and chords. Press **REC** to write them into the pattern. With playback stopped, releasing the last key saves the step and advances. During playback, **Live Rec** writes to the running step. When recording is enabled, **Shift + keyboard** adds notes to the current step. Press **REC** again or **STOP** to return to Preview.
 3. Use **← / →** to step back or forward. Hold **Shift** and press a button in the top row to jump directly within the current bank. **Synth–Mixer** select steps 1–4, **T1–T4** select 5–8, and **sound slots 1–8** select 9–16.
 4. Turn **Orange** to hold a chord across multiple steps. Click **Orange** to audition the step. Click **Blue** to advance to the next bank of 16.
 5. Press **Play**. To hear one track, hold its **1–8** sound-slot button and press **Play**. Release both buttons and press **Play** again to return to the current mixer settings. Tap **Scissors** to clear one step or hold and release it to clear the pattern. Press **Drop** to undo.
@@ -36,10 +36,18 @@ In **T1 Steps**, hold **Shift** and click **Gray** to generate a rhythm for the 
 
 Open **T2 Sound** and select a track. Click **Blue** to open the Synth browser or **Orange** to open the Drum browser. Both include sampler presets. In the OP-1 Field browser, use **Blue** for the category and **Ochre** for the preset. Play the keyboard to audition the sound, then press **Sequencer** to assign it to the XYZ track.
 
-XYZ imports sampler presets and keeps pad settings for supported drum kits. It captures native engines as short stereo samples, so sounds that evolve over time can play back differently from the original patch.
+XYZ imports sampler presets and keeps pad settings for supported drum kits. Captured native synths use six sampled pitches with roughly two seconds of audio each. XYZ waits for the previous sound to decay before sampling the next pitch. Sustaining sounds use a crossfaded loop when you hold a note. Choose an older captured synth again in the browser to replace its shorter recording.
 
-- Hold **Shift** on **Sound** to reveal the key, scale, and keyboard mode. **Blue** selects the key, **Ochre** selects the scale, and **Gray** switches between `NOTE`, `TRIAD`, and `SEVENTH`.
+- **Sound** plays one chromatic note per key. Hold **Shift** to audition and set the scale or chords. **Blue** selects the key, **Ochre** selects the scale, and **Gray** switches between `NOTE`, `TRIAD`, and `SEVENTH`.
 - Click **Gray** to open the built-in sounds and WAV slots. Put your own one-shots in **XYZ Samples** as `sample1.wav` through `sample8.wav`. Use 16-bit PCM WAV at 44.1 kHz, up to two seconds per file. For WAV slots, **Ochre**, **Gray**, and **Orange** adjust attack, decay, and release.
+
+### Switch between the native and captured patch
+
+![Sound Details showing a native synth and the captured patch saved on the track](images/live-capture.png)
+
+In **T2 Sound**, choose a track and click **Gray** to open **Details**. When the track has captured audio, click **Ochre** to switch between **Use Live** and **Use Capture**. The saved patch remains available after changing the playback source or restarting the device. The switch applies to the selected pattern.
+
+**Live** follows the Field's active Synth or Drum patch, with its native synthesis and modulation. For a live pad, load the pad in the Field's Synth browser and enter XYZ from Synth mode. Other XYZ tracks can keep playing their own captured sounds.
 
 ## Step Locks, Commands, and Live Fill
 
