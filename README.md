@@ -57,14 +57,24 @@ Each tape has its own XYZ bank. XYZ saves after a short pause. Press **Shift + R
 
 ## Mix, effects, and recording
 
-![Tape Route showing the destination track, take length, tape tempo, and cue](images/tape-route.png)
+![XYZ recording screen showing eight passes and the Tape overwrite warning](images/tape-route.png)
 
-In **T4 Mix**, turn **Blue** for track level and **Ochre** for pan. Press **Shift + 1–8** to mute tracks. Click **Orange** to open **Track FX**. Turn **Blue** to choose the effect and **Ochre** to set its wet mix. Click **Gray** to open **Tape Route**.
+In **T4 Mix**, turn **Blue** for track level and **Ochre** for pan. Press **Shift + 1–8** to mute tracks. Click **Orange** to open Track FX. Turn **Blue** to pick an effect and **Ochre** for its wet level.
 
-1. In **Tape Route**, select an XYZ track and use **Blue** to set the tape destination. You can route several XYZ tracks to the same destination.
-2. Turn **Ochre** to choose `FREE` or 1, 2, 4, or 8 bars. With the tape stopped, click **Ochre** to save the current position as a cue. Click **Orange** to return to it.
-3. Switch to **Tape** and select the destination. With Open Field's **8 tracks** pack installed, hold **Tape** and press **T1–T4** for destinations 5–8. Select the internal audio source for recording.
-4. Hold **Rec** and press **Play**. A fixed-length take starts at step 1 and follows the tape tempo. Each pass records to the selected tape track.
+Press **REC** in **Mix** or click **Gray** to open **Record to Tape**. Turn the first encoder (**Blue**) to select the recording mode.
+
+| Mode | What goes to Tape |
+| --- | --- |
+| **Selected** | The full XYZ mix goes to the currently selected Tape track. |
+| **Groups** | The selected Tape track receives the XYZ tracks assigned to it. Press **1–8** to pick an XYZ track and turn **Gray** to set its destination. |
+| **Separate** | XYZ records eight passes, one Tape track at a time. XYZ tracks 1–8 go to Tape tracks 1–8. Each pass overwrites the audio in its recorded range. |
+
+Turn **Ochre** to set **Free** or **1, 2, 4, 8, 16, 32, 64, 128, or 256 bars**. The take has to fit on the remaining Tape. Click **Ochre** to save the stopped playhead position as a cue. Click **Orange** to return to the cue.
+
+- **Selected or Groups** — Open **Tape**, select the destination, hold **REC**, and press **PLAY**. With Open Field’s **8 tracks** pack installed, **Tape + T1–T4** selects destinations 5–8. Use the same cue between groups when you want the recordings to line up.
+- **Separate** — Install Open Field’s **8 tracks** pack and turn Tape loop off. Hold **REC** and press **PLAY** from **Record to Tape** or from **Tape**. All eight passes start at the same position. In **Record to Tape**, this is the saved cue if you set one. In **Tape**, this is the current playhead. In **Free**, press **STOP** to end the first pass and set the duration for the next seven. Press **STOP** again to cancel the batch. With a fixed length, **STOP** cancels the batch immediately.
+
+**PLAY** on its own starts Tape and XYZ playback together.
 
 ## Help and troubleshooting
 
