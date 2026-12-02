@@ -63,9 +63,21 @@ Hold **Shift + a step button in the top row** to open **Step Locks**. Click **Bl
 
 ![The first eight piano keys launch and select scenes](images/scenes.png)
 
-![Pattern View showing eight tracks with individual pattern lengths](images/pattern-view.png)
+Open **T3 Scenes**. The first eight chromatic keys launch scenes 1–8. While the sequencer is playing, the scene change takes effect at the next bar. Hold **Shift** and press a key to select a scene for editing.
 
-Open **T3 Scenes**. The first eight chromatic keys launch scenes 1–8. While the sequencer is playing, the scene change takes effect at the next bar. Hold **Shift** and press a key to select a scene for editing. Press **T3** again to open **Pattern View**. Turn **Blue** to scroll, press **1–8** to select a track, and click **Orange** to open its steps.
+### Edit from Pattern View
+
+![The editable Pattern View with an outlined step cursor and independent lengths across eight tracks](images/pattern-view.png)
+
+Press **T3** again to open the grid. The white outline marks the selected step.
+
+- **1–8** selects a track. Turn **Gray** or use **← / →** to move step by step, including across a bank boundary. Hold **Shift** and press a top-row button to jump to a step in the current bank. **Blue** switches banks.
+- Click the gray **STEP ON/OFF** control to toggle the selected step. **Scissors** clears it and **Drop** undoes a clear. Press **REC** to enter notes and chords in the grid, or play the keys in **Preview** to audition.
+- Turn **Ochre** to set the selected track’s pattern length.
+- Click **Orange** to open or close Step Commands in the grid. **Blue** picks the command, **Ochre** sets its chance, and **Gray** sets Stutter repeats. Click **Gray** to clear the command. Use the arrows or **Shift + top row** to move the cursor while editing commands.
+- Press **T1** to open the full Steps screen at the current cursor. Press **T3** to return to the Scenes controls.
+
+### Arrange and save scenes
 
 In **Scenes**, turn **Blue** to select the track's pattern, **Gray** to select the next scene, and **Orange** to set the number of bars before the change. Click **Gray** to enable per-scene mutes and FX wet levels. To copy a scene, hold **Shift** and press **Lift**, then press the target piano key. The copy is selected for editing and keeps independent patterns, locks, and scene mix. Press **Lift** again to cancel the target selection.
 
