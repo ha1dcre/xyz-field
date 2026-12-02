@@ -92,7 +92,7 @@ Turn **Ochre** to set **Free** or **1, 2, 4, 8, 16, 32, 64, 128, or 256 bars**. 
 - **Selected or Groups** — Open **Tape**, select the destination, hold **REC**, and press **PLAY**. With Open Field’s **8 tracks** pack installed, **Tape + T1–T4** selects destinations 5–8. Use the same cue between groups when you want the recordings to line up.
 - **Separate** — Install Open Field’s **8 tracks** pack and turn Tape loop off. Hold **REC** and press **PLAY** from **Record to Tape** or from **Tape**. All eight passes start at the same position. In **Record to Tape**, this is the saved cue if you set one. In **Tape**, this is the current playhead. In **Free**, press **STOP** to end the first pass and set the duration for the next seven. Press **STOP** again to cancel the batch. With a fixed length, **STOP** cancels the batch immediately.
 
-**PLAY** on its own starts Tape and XYZ playback together.
+With **XYZ** selected and enabled for the active instrument, **PLAY** on Tape runs the pattern alongside the Tape. Switching the sequencer off or choosing a different sequencer stops XYZ. Your patterns stay saved with the project.
 
 ## Help and troubleshooting
 
