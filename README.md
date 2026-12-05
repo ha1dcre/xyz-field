@@ -2,7 +2,7 @@
 
 XYZ is a pattern sequencer for the OP-1 Field. Eight scenes link patterns across eight tracks. Each track has eight patterns with their own length and clock division, up to 64 steps per pattern. Each track can keep a captured sound from the Field browser. The screenshots show XYZ running in the OP-1 Field emulator.
 
-![XYZ Steps showing the step grid and the track-solo shortcut](images/steps.png)
+![Standard Steps view with sixteen numbered steps](images/steps.png)
 
 ## Install through Open Field
 
@@ -16,13 +16,41 @@ You need an OP-1 Field on OS **1.7.3** with **Open Field** installed. XYZ was te
 
 Keeping the same filename lets the installer replace the previous `XYZ.pack`. If you still have `patterntracks.pack` installed, mark it for removal in the same installer session.
 
+## Help and display size
+
+| Gesture | What happens |
+| --- | --- |
+| Tap **Help** and release | Open the manual at the current XYZ editor. Tap again to return to the same editor. |
+| Hold **Help** for **0.6 seconds** | Switch the size as soon as the hold registers. Release Help and keep editing. Hold again to switch back. |
+
+XYZ starts in the standard layout. Large text stays active as you move between XYZ pages and tape projects during the session. **Steps**, **Piano Roll**, and **Pattern View** show eight steps at a time in large text. Pattern View still shows all eight tracks, and your pattern keeps its full length.
+
+![Large Steps view of the same track, showing steps 1–8 and the selected note and hold](images/steps-large.png)
+
 ## Make your first pattern
 
 1. Open **T1 Steps** and select a track with the **1–8** sound-slot buttons.
 2. **Preview** lets you try notes and chords. Press **REC** to write them into the pattern. With playback stopped, releasing the last key saves the step and advances. During playback, **Live Rec** writes to the running step. When recording is enabled, **Shift + keyboard** adds notes to the current step. Press **REC** again or **STOP** to return to Preview.
 3. Use **← / →** to step back or forward. Hold **Shift** and press a button in the top row to jump directly within the current bank. **Synth–Mixer** select steps 1–4, **T1–T4** select 5–8, and **sound slots 1–8** select 9–16.
-4. Turn **Orange** to hold a chord across multiple steps. Click **Orange** to audition the step. Click **Blue** to advance to the next bank of 16.
+4. Turn **Orange** to hold a chord across multiple steps. Click **Orange** to audition the step. Click **Blue** to advance one screen of steps, sixteen in the standard layout or eight in large text.
 5. Press **Play**. To hear one track, hold its **1–8** sound-slot button and press **Play**. Release both buttons and press **Play** again to return to the current mixer settings. Tap **Scissors** to clear one step or hold and release it to clear the pattern. Press **Drop** to undo.
+
+### Piano Roll
+
+In **T1 Steps**, press **T1** again to open the current track’s piano roll. Press **T1** to return. The outlined cell selects a pitch and step. Notes stacked in a column form a chord. A bar extending to the right shows a held note.
+
+![Piano Roll showing several pitches starting together and extending across four steps](images/piano-roll.png)
+
+| Control | Action |
+| --- | --- |
+| Turn **Blue** or press **← / →** | Move the cursor in time. |
+| Turn **Ochre** | Move the cursor up or down by pitch. |
+| Click **Gray** | Add or remove the note at the outlined cell. |
+| Turn **Gray** | Set the step’s velocity. |
+| Turn **Orange** | Set how many steps the note or chord holds. |
+| Click **Orange** | Audition the step. |
+
+Play the keyboard in **Preview** to try notes. Press **REC** to enter notes or chords from the keyboard. Notes on the same step share their velocity and hold.
 
 ### Random Steps
 
@@ -83,6 +111,23 @@ In **Scenes**, turn **Blue** to select the track's pattern, **Gray** to select t
 
 Each tape has its own XYZ bank. XYZ saves after a short pause. Press **Shift + Rec** to save immediately. In **Scenes**, hold **Shift** and click **Ochre** to create a temporary checkpoint. Hold **Shift** and click **Orange** to restore it. In this mode, **Shift + Rec** commits the changes.
 
+### Save and load sequences
+
+In **T3 Scenes**, click **Blue** to open **Sequences**. Each slot holds an arrangement with its tracks, patterns, scenes, sound assignments and mix.
+
+![Sequences library with four This Tape slots and four Shared slots](images/library.png)
+
+| Keys | Slots | When to use them |
+| --- | --- | --- |
+| **1–4** | **This Tape** | Save up to four alternate arrangements for the current tape project. |
+| **5–8** | **Shared** | Save up to four arrangements you can recall from any tape on this Field. |
+
+Choose a slot with its key, the arrows or the blue encoder. Click **Gray** to save. Click it again to confirm an overwrite. To load, stop playback, click **Ochre**, then click it again to confirm. Click **Orange** to return to Scenes.
+
+Loading copies the sequence into the current working arrangement and keeps the destination tape’s audio, cue and routing. Subsequent edits autosave with that tape. To change the original slot, explicitly save it again. In a temporary checkpoint session, **Shift + REC** commits the working edit.
+
+Shared slots appear under **XYZ Sequences** as `sequence-01.xyz` through `sequence-04.xyz`. They reference the device’s captured sounds and WAVs. When transferring a sequence to another Field, include those sounds. If you have upper shared slots from an earlier test build, click **Blue** in the library to open **Old Slots** and recall them.
+
 ## Mix, effects, and recording
 
 ![The mixer with track 2 soloed](images/mix.png)
@@ -110,13 +155,17 @@ With **XYZ** selected and enabled for the active instrument, **PLAY** on Tape ru
 
 ![XYZ Help showing four mixer shortcuts](images/help.png)
 
-Press **Help** to open the guide for the current page. **T1–T4** jump to a topic. Turn **Blue** or use **← / →** to scroll. Press **Help** again to close it.
+Tap **Help** to open or close the guide for the current editor. **T1–T4** select a topic. Turn **Blue** or use **← / →** to read the next page. In the standard layout, clicking **Gray** changes the manual’s text size. Holding **Help** changes the size throughout XYZ.
+
+![Large-text Help showing two step-entry instructions with their physical controls](images/help-large.png)
 
 - **No sound** — Check the track in the mixer and audition it on **Sound**. If XYZ displays `DSP OFF`, check that the pack loaded and that your Open Field base is compatible.
 - **An effect goes dry** — `FX DRY` marks tracks where XYZ temporarily bypasses the track effect under high load. The mixer displays DSP load and voice count.
-- **Back up a project** — Back up the tape and its XYZ data under `user/pf/patterntracks/`. If you use custom WAVs, back up **XYZ Samples** as well.
+- **Back up a project** — Back up the tape and its XYZ data under `user/pf/patterntracks/`. Include **XYZ Sequences** for shared slots and **XYZ Samples** for custom WAVs.
 - **Remove the pack** — Click **Remove** next to XYZ in the Open Field installer and confirm on the OP-1 Field. The data folders stay on the device.
 
 ## Download and licensing
+
+Download the illustrated guide for offline use. [Download XYZ Manual](https://github.com/ha1dcre/xyz-field/releases/latest/download/XYZ-Manual.zip)
 
 This repository hosts the manual and public pack download. The XYZ source code is private. Install Open Field separately as the pack runtime. [Open Field and its license](https://github.com/LaP0573/open-field)
