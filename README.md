@@ -6,7 +6,7 @@ XYZ is a pattern sequencer for the OP-1 Field. Eight scenes link patterns across
 
 ## Install through Open Field
 
-You need an OP-1 Field on OS **1.7.3** with **Open Field** installed. XYZ v29 was tested on an OP-1 Field. For a first-time Open Field installation, follow the project guide. [Open Field guide](https://github.com/LaP0573/open-field/blob/main/docs/guide.md)
+You need an OP-1 Field on OS **1.7.3** with **Open Field** installed. For a first-time Open Field installation, follow the project guide. [Open Field guide](https://github.com/LaP0573/open-field/blob/main/docs/guide.md)
 
 1. [Download XYZ](https://github.com/ha1dcre/xyz-field/releases/latest/download/XYZ.pack).
 2. Turn on the OP-1 Field normally and connect it to your computer with a USB data cable.
@@ -84,6 +84,8 @@ XYZ imports sampler presets and keeps pad settings for supported drum kits. Capt
 In **T2 Sound**, choose a track and click **Gray** to open **Details**. When the track has captured audio, click **Ochre** to switch between **Use Live** and **Use Capture**. The saved patch remains available after changing the playback source or restarting the device. The switch applies to the selected pattern.
 
 **Live** follows the Field's active Synth or Drum patch, with its native synthesis and modulation. For a live pad, load the pad in the Field's Synth browser and enter XYZ from Synth mode. Other XYZ tracks can keep playing their own captured sounds.
+
+With Open Field base 0.41 or newer, XYZ tracks set to a native Field sound other than the one the unit is on also play live, up to two such sounds at once. A third one stays silent. On an older base, those tracks play only from their capture.
 
 ## Step Locks, Commands, and Live Fill
 
@@ -201,7 +203,7 @@ With **XYZ** selected and enabled for the active instrument, **PLAY** on Tape ru
 
 1. Enable XYZ in the sequencer slot, open Tape, and press **Shift + Help**. **CH7**, for example, means the keyboard plays XYZ track 7.
 2. Hold **Shift** and press a sound-slot key **1–8** to choose the XYZ instrument. The regular Tape track controls still select the recording destination.
-3. Press **Play** to run the arrangement. The white keys play scale chords and the black keys play single notes. The chord name appears beside the XYZ track number. Choose the root, scale and chord type in XYZ Sound with **Shift** and the first three knobs.
+3. Press **Play** to run the arrangement. On pitched tracks the white keys play scale chords and the black keys play single notes. On drum, kit and one-shot tracks each key plays its own pad, as on XYZ's keyboard. The chord name appears beside the XYZ track number. Choose the root, scale and chord type in XYZ Sound with **Shift** and the first three knobs.
 4. To print the arrangement and your live playing together, choose **Selected** in XYZ's recording window. On Tape choose the destination, hold **REC**, and press **Play**. **Stop** ends the take. Playing on Tape leaves your pattern steps alone.
 5. Press **Shift + Help** again to return to the regular Tape keyboard.
 
