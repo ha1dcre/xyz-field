@@ -6,7 +6,7 @@ XYZ is a pattern sequencer for the OP-1 Field. Eight scenes link patterns across
 
 ## Install through Open Field
 
-You need an OP-1 Field on OS **1.7.3** with **Open Field** installed. XYZ was tested in the emulator with **Open Field 0.31 / Base 49**. For a first-time Open Field installation, follow the project guide. [Open Field guide](https://github.com/LaP0573/open-field/blob/main/docs/guide.md)
+You need an OP-1 Field on OS **1.7.3** with **Open Field** installed. XYZ v29 was tested on an OP-1 Field. For a first-time Open Field installation, follow the project guide. [Open Field guide](https://github.com/LaP0573/open-field/blob/main/docs/guide.md)
 
 1. [Download XYZ](https://github.com/ha1dcre/xyz-field/releases/latest/download/XYZ.pack).
 2. Turn on the OP-1 Field normally and connect it to your computer with a USB data cable.
@@ -39,18 +39,26 @@ XYZ starts in the standard layout. Large text stays active as you move between X
 
 In **T1 Steps**, press **T1** again to open the current track’s piano roll. Press **T1** to return. The outlined cell selects a pitch and step. Notes stacked in a column form a chord. A bar extending to the right shows a held note.
 
-![Piano Roll showing several pitches starting together and extending across four steps](images/piano-roll.png)
+![Piano Roll with the selected pitch and its duration in quarter-step units](images/piano-roll-length.png)
 
 | Control | Action |
 | --- | --- |
 | Turn **Blue** or press **← / →** | Move the cursor in time. |
 | Turn **Ochre** | Move the cursor up or down by pitch. |
 | Click **Gray** | Add or remove the note at the outlined cell. |
-| Turn **Gray** | Set the step’s velocity. |
-| Turn **Orange** | Set how many steps the note or chord holds. |
+| Turn **Gray** | Set the velocity of the selected note. |
+| Turn **Orange** | Set the selected note’s duration in quarter-steps. Set **8** for two steps or **16** for four. |
 | Click **Orange** | Audition the step. |
 
-Play the keyboard in **Preview** to try notes. Press **REC** to enter notes or chords from the keyboard. Notes on the same step share their velocity and hold.
+Play the keyboard in **Preview** to try notes. Press **REC** to enter notes or chords from the keyboard. Each pitch in a chord can have its own velocity and duration. Hold **Shift** and turn **Blue** to change the track’s grid division.
+
+### Record, edit bars and generate rhythms
+
+In **Steps** or **Pattern View**, press **Shift + Help**. Turn blue to choose a tool.
+
+- **Record**. Turn ochre to choose **Grid**, **50%** snap or **Played** timing. From stopped, click orange for a four-beat count-in and play your phrase. Stop to finish. Overlapping notes keep their own start and release. A step holds up to five pitches. Click grey to toggle step audition while scrubbing.
+- **Bar Edit**. Turn ochre to select a bar. Click grey to insert a duplicate immediately after it, turn grey to transpose, or use the arrows to swap adjacent complete bars. A pattern can hold 64 steps. Click orange to return.
+- **Rhythm**. Turn ochre for the number of hits and grey to rotate them. The strip previews the rhythm across the track's length. Click orange to keep it or blue to cancel.
 
 ### Random Steps
 
@@ -86,6 +94,44 @@ Hold **Shift + a step button in the top row** to open **Step Locks**. Click **Bl
 - Hold **Shift** and click **Orange** to open **Step Commands**. Use the top row or arrows to select a step in the menu. Turn **Blue** to choose the command and **Ochre** to set its probability. Click **Gray** to clear it. Hold **Shift** and click **Blue** to change banks, or click **Blue** to go back.
 - **Reverse** flips playback direction each time it triggers. **Forward** sets playback to forward. **Stutter** retriggers the step. Hold **Shift + Scissors** to apply the selected Live Punch.
 - **Shift + Play** enables Fill while **Play** is held. When a step is nudged early, its note, command, and FX wet mix all check the Fill state at the earlier trigger time.
+
+## Performance FX
+
+Press **T4** for **Mix**, then click the blue knob labeled **Perform**. Sound-slot keys **1–8** choose the instrument. The piano keyboard still plays it. Hold a pad to apply it and turn orange to change its setting. If you hold two pads, the last one wins. Releasing it returns to the first.
+
+### Bank A · rhythm and playback
+
+![Bank A with Reverse held on track 1](images/perform-a.png)
+
+| Pad | What you hear | Orange |
+| --- | --- | --- |
+| T1 · Roll | Retriggers the current programmed hit or chord. Rests stay silent. | 2, 3, 4 or 8 hits per active step |
+| T2 · Reverse | Repeats the recent audio backwards while the pattern continues. In **Step Order**, notes walk backwards and rejoin the arrangement on release. | 1/8, 1/16 or 1/32 note of audio, then Step Order |
+| T3 · Stutter | Repeats the last played step or chord, including across rests. | 2, 4, 8 or 16 hits per step, up to one hit per clock tick |
+| T4 · Slice | Loops the instrument’s recent stereo audio, including its track effect. | 1/16, 1/32, 1/64 or 1/128 note |
+
+### Bank B · pitch and tone
+
+![Bank B with Crush set to 4 bits](images/perform-b.png)
+
+Click the **ochre knob** in Perform to switch between banks A and B. The same click works in Tape's FX layer. In bank B, hold a pad and turn **orange** to choose its setting.
+
+| Bank B pad | Effect | Orange knob |
+| --- | --- | --- |
+| T1 · Pitch | Shifts the playing stereo sound, including sustained notes. | −12, −7, +7 or +12 semitones |
+| T2 · Crush | Reduces bit depth. | 12, 8, 6 or 4 bits |
+| T3 · Saturate | Adds soft-clipping drive. | +3, +6, +12 or +18 dB |
+| T4 · Filter | Rolls off high frequencies with a low-pass filter. | 6 kHz, 2 kHz, 800 Hz or 250 Hz |
+
+Bank B works on XYZ instruments, samples and captured patches. For a live native Field sound, open **T2 Sound → Details** and click **Ochre** for **Use Capture**. Both banks use the same per-track FX lane. One pad plays at a time on each track.
+
+**Try Stutter in Bank A.** Start a drum pattern with a snare and a few rests. Select the snare track, hold **T3**, turn orange, and release on the downbeat. With **FX REC OFF**, you can audition fills freely.
+
+**Keep it.** Click **Gray** to arm **FX REC**, then play the pads during playback. XYZ stores the held effect and its amount at quarter-step resolution in that track’s playing pattern. Click **Gray** again or stop to finish. **Drop** undoes the pass and **Shift + Drop** redoes it. **Shift + Scissors** clears the current FX lane. The strip shows which steps contain FX. The saved gestures also play back after leaving the page. A different track selection disarms FX recording.
+
+**Play it on Tape.** Enable Tape chords with **Shift + Help**, then click the orange knob beside **FX** to enter the pads. The compact header shows **FX** or **FX REC**. While in this mode T1–T4 are pads. Click blue to return them to Tape track selection. **Shift + 1–8** selects the XYZ instrument, **Gray** arms the FX lane, and native **REC + Play** records audio to Tape.
+
+**Reverse and Slice sources.** Local instruments, samples and captured patches provide stereo audio. A live native Field patch uses Step Order for Reverse. Use its capture in Sound for backwards audio or Slice. Previously recorded Reverse gestures keep their original step-direction behavior.
 
 ## Scenes and projects
 
@@ -150,6 +196,14 @@ Turn **Ochre** to set **Free** or **1, 2, 4, 8, 16, 32, 64, 128, or 256 bars**. 
 - **Separate** — Install Open Field’s **8 tracks** pack and turn Tape loop off. Hold **REC** and press **PLAY** from **Record to Tape** or from **Tape**. All eight passes start at the same position. In **Record to Tape**, this is the saved cue if you set one. In **Tape**, this is the current playhead. In **Free**, press **STOP** to end the first pass and set the duration for the next seven. Press **STOP** again to cancel the batch. With a fixed length, **STOP** cancels the batch immediately.
 
 With **XYZ** selected and enabled for the active instrument, **PLAY** on Tape runs the pattern alongside the Tape. Switching the sequencer off or choosing a different sequencer stops XYZ. Your patterns stay saved with the project.
+
+### Play chords directly on Tape
+
+1. Enable XYZ in the sequencer slot, open Tape, and press **Shift + Help**. **CH7**, for example, means the keyboard plays XYZ track 7.
+2. Hold **Shift** and press a sound-slot key **1–8** to choose the XYZ instrument. The regular Tape track controls still select the recording destination.
+3. Press **Play** to run the arrangement. The white keys play scale chords and the black keys play single notes. The chord name appears beside the XYZ track number. Choose the root, scale and chord type in XYZ Sound with **Shift** and the first three knobs.
+4. To print the arrangement and your live playing together, choose **Selected** in XYZ's recording window. On Tape choose the destination, hold **REC**, and press **Play**. **Stop** ends the take. Playing on Tape leaves your pattern steps alone.
+5. Press **Shift + Help** again to return to the regular Tape keyboard.
 
 ## Help and troubleshooting
 
