@@ -6,7 +6,7 @@ XYZ is a pattern sequencer for the OP-1 Field. Eight scenes link patterns across
 
 ## Install through Open Field
 
-You need an OP-1 Field on OS **1.7.3** with **Open Field** installed. XYZ v29 was tested on an OP-1 Field. For a first-time Open Field installation, follow the project guide. [Open Field guide](https://github.com/LaP0573/open-field/blob/main/docs/guide.md)
+You need an OP-1 Field on OS **1.7.3** with **Open Field** installed. XYZ v30 was checked on an OP-1 Field and in the OP-1 Field emulator. For a first-time Open Field installation, follow the project guide. [Open Field guide](https://github.com/LaP0573/open-field/blob/main/docs/guide.md)
 
 1. [Download XYZ](https://github.com/ha1dcre/xyz-field/releases/latest/download/XYZ.pack).
 2. Turn on the OP-1 Field normally and connect it to your computer with a USB data cable.
@@ -26,6 +26,8 @@ Keeping the same filename lets the installer replace the previous `XYZ.pack`. If
 XYZ starts in the standard layout. Large text stays active as you move between XYZ pages and tape projects during the session. **Steps**, **Piano Roll**, and **Pattern View** show eight steps at a time in large text. Pattern View still shows all eight tracks, and your pattern keeps its full length.
 
 ![Large Steps view of the same track, showing steps 1–8 and the selected note and hold](images/steps-large.png)
+
+The four page tabs sit at the top of the screen. Under them, on the right, an orange line appears only when something needs attention: **DSP OFF**, **TAPE OFF**, **SAVE ERROR**, **REC**, **SOLO** with the track number, **ARMED**, a queued scene such as **SCENE > 3**, or **TEMP SAVE**.
 
 ## Make your first pattern
 
@@ -89,7 +91,7 @@ With Open Field base 0.41 or newer, XYZ tracks set to a native Field sound other
 
 ## Step Locks, Commands, and Live Fill
 
-![XYZ Step Commands showing Reverse and direct step selection](images/commands.png)
+![XYZ Step Commands showing Stutter on step 9 and direct step selection](images/commands.png)
 
 Hold **Shift + a step button in the top row** to open **Step Locks**. Click **Blue** to open **Step Automation**, where you can adjust sample start, pitch, low-pass cutoff, and FX wet mix. **Shift** shows timing and conditions. Hold **Shift + Step** and press **← / →** to nudge the note earlier or later.
 
@@ -124,6 +126,18 @@ Click the **ochre knob** in Perform to switch between banks A and B. The same cl
 | T2 · Crush | Reduces bit depth. | 12, 8, 6 or 4 bits |
 | T3 · Saturate | Adds soft-clipping drive. | +3, +6, +12 or +18 dB |
 | T4 · Filter | Rolls off high frequencies with a low-pass filter. | 6 kHz, 2 kHz, 800 Hz or 250 Hz |
+
+### Latch, fills and variation
+
+| In Perform | What it does |
+| --- | --- |
+| Click **Orange** | **Latch**: a pad keeps playing after you release it. Tap the latched pad again to release it. |
+| **Shift + T1–T4** | **Fill on the bar**: queues the pad for the end of the bar. It plays up to the next downbeat. Press the same pad again to cancel. The status line shows **Fill queued**, then **Fill playing**. |
+| Turn **Blue** | **Fill length**: 1/8, 1/4 or 1/2 note before the downbeat. |
+| Turn **Gray** | **Vary**: off or 1–7. A hit may swap with another hit from the same place in the beat, and now and then plays a two-hit roll. |
+| Turn **Ochre** | **Vary seed**: 1–16. The same seed gives the same variation, and it repeats every four passes. |
+
+Vary and its seed are saved with each track.
 
 Bank B works on XYZ instruments, samples and captured patches. For a live native Field sound, open **T2 Sound → Details** and click **Ochre** for **Use Capture**. Both banks use the same per-track FX lane. One pad plays at a time on each track.
 
@@ -183,6 +197,8 @@ Shared slots appear under **XYZ Sequences** as `sequence-01.xyz` through `sequen
 ![XYZ recording screen showing eight passes and the Tape overwrite warning](images/tape-route.png)
 
 In **T4 Mix**, turn **Blue** for track level and **Ochre** for pan. Press **Shift + 1–8** to mute tracks. Click **Ochre** to solo the selected track, then click again on that track to clear solo. Solo is a monitoring control and Tape records using the selected routing mode. Click **Orange** to open Track FX. Turn **Blue** to pick an effect and **Ochre** for its wet level.
+
+Each strip shows the track's live level meter next to its level setting. The meter turns orange when the track reaches the output's clipping point. To duck a track, select it, hold **Shift** and turn **Blue** to choose the track that pushes it down. Turn **Ochre** with **Shift** for the depth, from 1 to 7. The ducked track dips by up to seven eighths while the other track plays, and its strip shows the dip in amber.
 
 Press **REC** in **Mix** or click **Gray** to open **Record to Tape**. Turn the first encoder (**Blue**) to select the recording mode.
 
