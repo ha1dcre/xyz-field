@@ -195,7 +195,9 @@ Press **REC** in **Mix** or click **Gray** to open **Record to Tape**. Turn the 
 Turn **Ochre** to set **Free** or **1, 2, 4, 8, 16, 32, 64, 128, or 256 bars**. The take has to fit on the remaining Tape. Click **Ochre** to save the stopped playhead position as a cue. Click **Orange** to return to the cue.
 
 - **Selected or Groups** — Open **Tape**, select the destination, hold **REC**, and press **PLAY**. With Open Field’s **8 tracks** pack installed, **Tape + T1–T4** selects destinations 5–8. Use the same cue between groups when you want the recordings to line up.
-- **Separate** — Install Open Field’s **8 tracks** pack and turn Tape loop off. Hold **REC** and press **PLAY** from **Record to Tape** or from **Tape**. All eight passes start at the same position. In **Record to Tape**, this is the saved cue if you set one. In **Tape**, this is the current playhead. In **Free**, press **STOP** to end the first pass and set the duration for the next seven. Press **STOP** again to cancel the batch. With a fixed length, **STOP** cancels the batch immediately.
+- **Separate** — Install Open Field’s **8 tracks** pack and turn Tape loop off. Stay in XYZ’s **Record to Tape** window, hold **REC**, and press **PLAY**. The window shows **Start 8 Passes**. Each pass starts at the saved cue, or at the current playhead if you have no cue. Tape shows the current pass and destination during the take. In **Free**, press **STOP** to end the first pass and set the duration for the next seven. Press **STOP** again to cancel the batch. With a fixed length, **STOP** cancels the batch immediately.
+
+If **Separate** is saved and you start recording directly in **Tape**, Tape records the full XYZ mix to the selected track. Press **STOP** to end that take.
 
 With **XYZ** selected and enabled for the active instrument, **PLAY** on Tape runs the pattern alongside the Tape. Switching the sequencer off or choosing a different sequencer stops XYZ. Your patterns stay saved with the project.
 
