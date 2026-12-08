@@ -8,7 +8,7 @@ XYZ is a pattern sequencer for the OP-1 Field. Eight scenes link patterns across
 
 You need an OP-1 Field on OS **1.7.3** with **Open Field** installed. XYZ v30 was checked on an OP-1 Field and in the OP-1 Field emulator. For a first-time Open Field installation, follow the project guide. [Open Field guide](https://github.com/LaP0573/open-field/blob/main/docs/guide.md)
 
-1. [Download XYZ](https://github.com/ha1dcre/xyz-field/releases/latest/download/XYZ.pack).
+1. [Download XYZ](https://github.com/ha1dcre/field-packs/raw/main/xyz/XYZ.pack).
 2. Turn on the OP-1 Field normally and connect it to your computer with a USB data cable.
 3. In Chrome, open the installer and click **Connect**. Under **Packs**, use **+** to add `XYZ.pack`. [Open Field installer](https://lap0573.github.io/open-field/)
 4. Send the changes, confirm with **T1** on the OP-1 Field, and wait for it to restart.
@@ -23,7 +23,7 @@ Keeping the same filename lets the installer replace the previous `XYZ.pack`. If
 | Tap **Help** and release | Open the manual at the current XYZ editor. Tap again to return to the same editor. |
 | Hold **Help** for **0.6 seconds** | Switch the size as soon as the hold registers. Release Help and keep editing. Hold again to switch back. |
 
-XYZ starts in the standard layout. Large text stays active as you move between XYZ pages and tape projects during the session. **Steps**, **Piano Roll**, and **Pattern View** show eight steps at a time in large text. Pattern View still shows all eight tracks, and your pattern keeps its full length.
+Every word on XYZ's screens is set in the OP-1 Field's own letters, and no two words ever overlap. XYZ starts in the standard layout. Large text stays active as you move between XYZ pages and tape projects during the session. **Steps**, **Piano Roll**, and **Pattern View** show eight steps at a time in large text. Pattern View still shows all eight tracks, and your pattern keeps its full length.
 
 ![Large Steps view of the same track, showing steps 1–8 and the selected note and hold](images/steps-large.png)
 
@@ -32,9 +32,9 @@ The four page tabs sit at the top of the screen. Under them, on the right, an or
 ## Make your first pattern
 
 1. Open **T1 Steps** and select a track with the **1–8** sound-slot buttons.
-2. **Preview** lets you try notes and chords. Press **REC** to write them into the pattern. With playback stopped, releasing the last key saves the step and advances. During playback, **Live Rec** writes to the running step. When recording is enabled, **Shift + keyboard** adds notes to the current step. Press **REC** again or **STOP** to return to Preview.
+2. **Preview** lets you try notes and chords. To place what you just played without recording, click **Gray**: the knob reads **SET NOTE** and puts the last note or chord on the selected step. Press **REC** to write notes as you play them. With playback stopped, releasing the last key saves the step and advances. During playback, **Live Rec** writes to the running step. When recording is enabled, **Shift + keyboard** adds notes to the current step. Press **REC** again or **STOP** to return to Preview.
 3. Use **← / →** to step back or forward. Hold **Shift** and press a button in the top row to jump directly within the current bank. **Synth–Mixer** select steps 1–4, **T1–T4** select 5–8, and **sound slots 1–8** select 9–16.
-4. Turn **Orange** to hold a chord across multiple steps. Click **Orange** to audition the step. Click **Blue** to advance one screen of steps, sixteen in the standard layout or eight in large text.
+4. Turn **Orange** to hold a chord across multiple steps. Click **Orange** to audition the step. When the pattern is longer than one screen, **Blue** reads **NEXT PAGE**: click it to advance one screen of steps, sixteen in the standard layout or eight in large text.
 5. Press **Play**. To hear one track, hold its **1–8** sound-slot button and press **Play**. Release both buttons and press **Play** again to return to the current mixer settings. Tap **Scissors** to clear one step or hold and release it to clear the pattern. Press **Drop** to undo.
 
 ### Piano Roll
@@ -81,8 +81,6 @@ XYZ imports sampler presets and keeps pad settings for supported drum kits. Capt
 
 ### Switch between the native and captured patch
 
-![Sound Details showing a native synth and the captured patch saved on the track](images/live-capture.png)
-
 In **T2 Sound**, choose a track and click **Gray** to open **Details**. When the track has captured audio, click **Ochre** to switch between **Use Live** and **Use Capture**. The saved patch remains available after changing the playback source or restarting the device. The switch applies to the selected pattern.
 
 **Live** follows the Field's active Synth or Drum patch, with its native synthesis and modulation. For a live pad, load the pad in the Field's Synth browser and enter XYZ from Synth mode. Other XYZ tracks can keep playing their own captured sounds.
@@ -126,6 +124,12 @@ Click the **ochre knob** in Perform to switch between banks A and B. The same cl
 | T2 · Crush | Reduces bit depth. | 12, 8, 6 or 4 bits |
 | T3 · Saturate | Adds soft-clipping drive. | +3, +6, +12 or +18 dB |
 | T4 · Filter | Rolls off high frequencies with a low-pass filter. | 6 kHz, 2 kHz, 800 Hz or 250 Hz |
+
+### All tracks at once
+
+![Perform with ALL selected: the pads play on every track](images/perform-all.png)
+
+Press the selected instrument's key **1–8** again and the header reads **ALL**. The pads now play on every track at once. **Roll** and **Stutter** repeat each track's own steps. **Reverse**, **Slice** and bank B work on the summed output, as one effect on the whole mix. Latch, fills on the bar and Vary work as on one track. FX REC is off under ALL. Press the same key again, or any other track key, to return to one track.
 
 ### Latch, fills and variation
 
@@ -240,6 +244,6 @@ Tap **Help** to open or close the guide for the current editor. **T1–T4** sele
 
 ## Download and licensing
 
-Download the illustrated guide for offline use. [Download XYZ Manual](https://github.com/ha1dcre/xyz-field/releases/latest/download/XYZ-Manual.zip)
+Download the illustrated guide for offline use. [Download XYZ Manual](https://github.com/ha1dcre/field-packs/raw/main/xyz/XYZ-Manual.zip)
 
 This repository hosts the manual and public pack download. The XYZ source code is private. Install Open Field separately as the pack runtime. [Open Field and its license](https://github.com/LaP0573/open-field)
