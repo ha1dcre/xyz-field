@@ -6,9 +6,9 @@ XYZ is a pattern sequencer for the OP-1 Field. Eight scenes link patterns across
 
 ## Install through Open Field
 
-You need an OP-1 Field on OS **1.7.3** with **Open Field** installed. XYZ v30 was checked on an OP-1 Field and in the OP-1 Field emulator. For a first-time Open Field installation, follow the project guide. [Open Field guide](https://github.com/LaP0573/open-field/blob/main/docs/guide.md)
+You need an OP-1 Field on OS **1.7.3** with **Open Field** installed. XYZ v31 was checked on an OP-1 Field and in the OP-1 Field emulator. For a first-time Open Field installation, follow the project guide. [Open Field guide](https://github.com/LaP0573/open-field/blob/main/docs/guide.md)
 
-1. [Download XYZ](https://github.com/ha1dcre/field-packs/raw/main/xyz/XYZ.pack).
+1. [Download XYZ](https://github.com/ha1dcre/xyz-field/releases/latest/download/XYZ.pack).
 2. Turn on the OP-1 Field normally and connect it to your computer with a USB data cable.
 3. In Chrome, open the installer and click **Connect**. Under **Packs**, use **+** to add `XYZ.pack`. [Open Field installer](https://lap0573.github.io/open-field/)
 4. Send the changes, confirm with **T1** on the OP-1 Field, and wait for it to restart.
@@ -37,6 +37,16 @@ The four page tabs sit at the top of the screen. Under them, on the right, an or
 4. Turn **Orange** to hold a chord across multiple steps. Click **Orange** to audition the step. When the pattern is longer than one screen, **Blue** reads **NEXT PAGE**: click it to advance one screen of steps, sixteen in the standard layout or eight in large text.
 5. Press **Play**. To hear one track, hold its **1–8** sound-slot button and press **Play**. Release both buttons and press **Play** again to return to the current mixer settings. Tap **Scissors** to clear one step or hold and release it to clear the pattern. Press **Drop** to undo.
 
+### Held notes and track rate
+
+A line under the Steps grid shows how far a held note continues, even over a page change or around the pattern loop. The selected step's line is amber. **Hold** shows the duration in steps. For a chord, it shows the longest note. For example, **15.75** is 15 steps and three quarters. The display also reads lengths from patterns you have already recorded.
+
+![Steps with a live-recorded chord and Hold at 15.75 steps](images/step-holds.png)
+
+In **Steps**, hold **Shift** and turn **Blue** to set **Rate**. Turn left for **1/4** (one step per beat) or **1/2** (one step every two beats). The rate belongs to the selected track's pattern. The other tracks keep playing at their own rates.
+
+![Steps with Shift held and Rate set to 1/2](images/slow-rate.png)
+
 ### Piano Roll
 
 In **T1 Steps**, press **T1** again to open the current track’s piano roll. Press **T1** to return. The outlined cell selects a pitch and step. Notes stacked in a column form a chord. A bar extending to the right shows a held note.
@@ -60,7 +70,9 @@ In **Steps** or **Pattern View**, press **Shift + Help**. Turn blue to choose a 
 
 - **Record**. Turn ochre to choose **Grid**, **50%** snap or **Played** timing. From stopped, click orange for a four-beat count-in and play your phrase. Stop to finish. Overlapping notes keep their own start and release. A step holds up to five pitches. Click grey to toggle step audition while scrubbing.
 - **Bar Edit**. Turn ochre to select a bar. Click grey to insert a duplicate immediately after it, turn grey to transpose, or use the arrows to swap adjacent complete bars. A pattern can hold 64 steps. Click orange to return.
-- **Rhythm**. Turn ochre for the number of hits and grey to rotate them. The strip previews the rhythm across the track's length. Click orange to keep it or blue to cancel.
+- **Rhythm**. Open it directly with an **Ochre click** in Pattern View. Turn **Ochre** for the number of hits and **Gray** to rotate them. Use **1–8** to toggle individual steps and **← / →** to change banks. Play to hear the preview, click **Orange** to keep it or click **Blue** to restore the previous rhythm.
+
+![Live Rhythm editor with hits, rotation and the eight step buttons](images/rhythm.png)
 
 ### Random Steps
 
@@ -74,10 +86,23 @@ In **T1 Steps**, hold **Shift** and click **Gray** to generate a rhythm for the 
 
 Open **T2 Sound** and select a track. Click **Blue** to open the Synth browser or **Orange** to open the Drum browser. Both include sampler presets. In the OP-1 Field browser, use **Blue** for the category and **Ochre** for the preset. Play the keyboard to audition the sound, then press **Sequencer** to assign it to the XYZ track.
 
+The capture screen shows the destination track, the current note or drum pad, and the save stage. Wait for **Sound assigned to track** before auditioning the capture.
+
+![Synth capture in progress with the destination track and note counter](images/capture-progress.png)
+
 XYZ imports sampler presets and keeps pad settings for supported drum kits. Captured native synths use six sampled pitches with roughly two seconds of audio each. XYZ waits for the previous sound to decay before sampling the next pitch. Sustaining sounds use a crossfaded loop when you hold a note. Choose an older captured synth again in the browser to replace its shorter recording.
 
 - **Sound** plays one chromatic note per key. Hold **Shift** to audition and set the scale or chords. **Blue** selects the key, **Ochre** selects the scale, and **Gray** switches between `NOTE`, `TRIAD`, and `SEVENTH`.
-- Click **Gray** to open the built-in sounds and WAV slots. Put your own one-shots in **XYZ Samples** as `sample1.wav` through `sample8.wav`. Use 16-bit PCM WAV at 44.1 kHz, up to two seconds per file. For WAV slots, **Ochre**, **Gray**, and **Orange** adjust attack, decay, and release.
+- Click **Gray** to open the built-in sounds and details. In **Sound**, hold **Shift** and click **Orange** to open the WAV slots. For WAV slots, **Ochre**, **Gray**, and **Orange** adjust attack, decay, and release when turned.
+
+### Slice a WAV on one track
+
+1. Put your WAV in **XYZ Samples** as `sample1.wav` through `sample8.wav`. Use 16-bit PCM WAV at 44.1 kHz, up to two seconds per file.
+2. On the track you want to slice, open **Sound**, hold **Shift**, and click **Orange**. Turn **Blue** to choose the WAV slot.
+3. Click **Orange** to turn on **Slice**. The waveform shows 16 equal divisions. Play the first 16 chromatic keys to trigger them. Use **Steps** or **Piano Roll** to sequence them.
+4. Click **Orange** again to return to one-shot playback. Enabling Slice on another track moves the slice assignment there.
+
+![WAV details showing the waveform split into 16 playable slices](images/wav-slices.png)
 
 ### Switch between the native and captured patch
 
@@ -100,6 +125,10 @@ Hold **Shift + a step button in the top row** to open **Step Locks**. Click **Bl
 ## Performance FX
 
 Press **T4** for **Mix**, then click the blue knob labeled **Perform**. Sound-slot keys **1–8** choose the instrument. The piano keyboard still plays it. Hold a pad to apply it and turn orange to change its setting. If you hold two pads, the last one wins. Releasing it returns to the first.
+
+The active pad shows its current setting while you turn **Orange**.
+
+![Perform with Stutter held and its current repeat count](images/perform-held.png)
 
 ### Bank A · rhythm and playback
 
@@ -137,6 +166,7 @@ Press the selected instrument's key **1–8** again and the header reads **ALL**
 | --- | --- |
 | Click **Orange** | **Latch**: a pad keeps playing after you release it. Tap the latched pad again to release it. |
 | **Shift + T1–T4** | **Fill on the bar**: queues the pad for the end of the bar. It plays up to the next downbeat. Press the same pad again to cancel. The status line shows **Fill queued**, then **Fill playing**. |
+| **Shift + click Orange** | **Fill Mode** lets you queue a fill with a single pad press. Repeat the gesture to return to momentary pads. |
 | Turn **Blue** | **Fill length**: 1/8, 1/4 or 1/2 note before the downbeat. |
 | Turn **Gray** | **Vary**: off or 1–7. A hit may swap with another hit from the same place in the beat, and now and then plays a two-hit roll. |
 | Turn **Ochre** | **Vary seed**: 1–16. The same seed gives the same variation, and it repeats every four passes. |
@@ -149,7 +179,7 @@ Bank B works on XYZ instruments, samples and captured patches. For a live native
 
 **Keep it.** Click **Gray** to arm **FX REC**, then play the pads during playback. XYZ stores the held effect and its amount at quarter-step resolution in that track’s playing pattern. Click **Gray** again or stop to finish. **Drop** undoes the pass and **Shift + Drop** redoes it. **Shift + Scissors** clears the current FX lane. The strip shows which steps contain FX. The saved gestures also play back after leaving the page. A different track selection disarms FX recording.
 
-**Play it on Tape.** Enable Tape chords with **Shift + Help**, then click the orange knob beside **FX** to enter the pads. The compact header shows **FX** or **FX REC**. While in this mode T1–T4 are pads. Click blue to return them to Tape track selection. **Shift + 1–8** selects the XYZ instrument, **Gray** arms the FX lane, and native **REC + Play** records audio to Tape.
+**Play it on Tape.** Enable Tape chords with **Shift + Help**, then click the orange knob beside **FX** to enter the pads. The compact header shows **FX** or **FX REC**. While in this mode T1–T4 are pads. **Shift + T1–T4** queues a fill and **CUE** shows it is waiting. Click **Blue** to return the pads to Tape track selection. **Shift + 1–8** selects the XYZ instrument, **Gray** arms the FX lane, and native **REC + Play** records audio to Tape.
 
 **Reverse and Slice sources.** Local instruments, samples and captured patches provide stereo audio. A live native Field patch uses Step Order for Reverse. Use its capture in Sound for backwards audio or Slice. Previously recorded Reverse gestures keep their original step-direction behavior.
 
@@ -167,7 +197,7 @@ Press **T3** again to open the grid. The white outline marks the selected step.
 
 - **1–8** selects a track. Turn **Gray** or use **← / →** to move step by step, including across a bank boundary. Hold **Shift** and press a top-row button to jump to a step in the current bank. **Blue** switches banks.
 - Click the gray **STEP ON/OFF** control to toggle the selected step. **Scissors** clears it and **Drop** undoes a clear. Press **REC** to enter notes and chords in the grid, or play the keys in **Preview** to audition.
-- Turn **Ochre** to set the selected track’s pattern length.
+- Turn **Ochre** to set the selected track’s pattern length. Click it to open the live **Rhythm** editor.
 - Click **Orange** to open or close Step Commands in the grid. **Blue** picks the command, **Ochre** sets its chance, and **Gray** sets Stutter repeats. Click **Gray** to clear the command. Use the arrows or **Shift + top row** to move the cursor while editing commands.
 - Press **T1** to open the full Steps screen at the current cursor. Press **T3** to return to the Scenes controls.
 
@@ -238,12 +268,13 @@ Tap **Help** to open or close the guide for the current editor. **T1–T4** sele
 ![Large-text Help showing two step-entry instructions with their physical controls](images/help-large.png)
 
 - **No sound** — Check the track in the mixer and audition it on **Sound**. If XYZ displays `DSP OFF`, check that the pack loaded and that your Open Field base is compatible.
+- **Sound budget** — v31 reserves 24% less DSP at startup than v30. XYZ loads WAV slots as needed. The available budget also depends on the other sound packs installed.
 - **An effect goes dry** — `FX DRY` marks tracks where XYZ temporarily bypasses the track effect under high load. The mixer displays DSP load and voice count.
 - **Back up a project** — Back up the tape and its XYZ data under `user/pf/patterntracks/`. Include **XYZ Sequences** for shared slots and **XYZ Samples** for custom WAVs.
 - **Remove the pack** — Click **Remove** next to XYZ in the Open Field installer and confirm on the OP-1 Field. The data folders stay on the device.
 
 ## Download and licensing
 
-Download the illustrated guide for offline use. [Download XYZ Manual](https://github.com/ha1dcre/field-packs/raw/main/xyz/XYZ-Manual.zip)
+Download the illustrated guide for offline use. [Download XYZ Manual](https://github.com/ha1dcre/xyz-field/releases/latest/download/XYZ-Manual.zip)
 
 This repository hosts the manual and public pack download. The XYZ source code is private. Install Open Field separately as the pack runtime. [Open Field and its license](https://github.com/LaP0573/open-field)
