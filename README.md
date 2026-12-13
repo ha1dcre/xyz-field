@@ -6,7 +6,7 @@ XYZ is a pattern sequencer for the OP-1 Field. Eight scenes link patterns across
 
 ## Install through Open Field
 
-You need an OP-1 Field on OS **1.7.3** with **Open Field** installed. XYZ v31 was checked on an OP-1 Field and in the OP-1 Field emulator. For a first-time Open Field installation, follow the project guide. [Open Field guide](https://github.com/LaP0573/open-field/blob/main/docs/guide.md)
+You need an OP-1 Field on OS **1.7.3** with **Open Field** installed. XYZ was checked on an OP-1 Field and in the OP-1 Field emulator. For a first-time Open Field installation, follow the project guide. [Open Field guide](https://github.com/LaP0573/open-field/blob/main/docs/guide.md)
 
 1. [Download XYZ](https://github.com/ha1dcre/xyz-field/releases/latest/download/XYZ.pack).
 2. Turn on the OP-1 Field normally and connect it to your computer with a USB data cable.
@@ -278,3 +278,7 @@ Tap **Help** to open or close the guide for the current editor. **T1–T4** sele
 Download the illustrated guide for offline use. [Download XYZ Manual](https://github.com/ha1dcre/xyz-field/releases/latest/download/XYZ-Manual.zip)
 
 This repository hosts the manual and public pack download. The XYZ source code is private. Install Open Field separately as the pack runtime. [Open Field and its license](https://github.com/LaP0573/open-field)
+
+## Dense patterns
+
+XYZ v32 reduces processing work in busy patterns and keeps the 67,000-cycle reservation. On **Sound**, press **T2** again to open or close Details. Grey click is also available.
